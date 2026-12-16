@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At four lines the denominator is six and the value is four thirds.",
+      "clause": "size",
+      "conclusion": "Integer division of the successor by two rounds half the size upwards for either parity. Four lines yield four thirds, consistent with two triangles and a quadrilateral.",
+      "definitions": "Four lines are included as the first admissible planar size.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Four general lines yield three bounded chambers and a positive mean.",
+      "quantifiers": "Each planar size from four onward has its own optimizing arrangement.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At four lines the denominator is six and the value is four thirds.",
+      "clause": "maximum",
+      "conclusion": "Integer division of the successor by two rounds half the size upwards for either parity. Four lines yield four thirds, consistent with two triangles and a quadrilateral.",
+      "definitions": "The planar value is asserted to be attained and optimal.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Four general lines yield three bounded chambers and a positive mean.",
+      "quantifiers": "Each planar size from four onward has its own optimizing arrangement.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At four lines the denominator is six and the value is four thirds.",
+      "clause": "ceiling",
+      "conclusion": "Integer division of the successor by two rounds half the size upwards for either parity. Four lines yield four thirds, consistent with two triangles and a quadrilateral.",
+      "definitions": "Dividing the successor by two gives the upper integer half for both parities.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Four general lines yield three bounded chambers and a positive mean.",
+      "quantifiers": "Each planar size from four onward has its own optimizing arrangement.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At four lines the denominator is six and the value is four thirds.",
+      "clause": "denominator",
+      "conclusion": "Integer division of the successor by two rounds half the size upwards for either parity. Four lines yield four thirds, consistent with two triangles and a quadrilateral.",
+      "definitions": "Both consecutive factors are positive throughout the planar range.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Four general lines yield three bounded chambers and a positive mean.",
+      "quantifiers": "Each planar size from four onward has its own optimizing arrangement.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b1c1ca966285175222136b39b9caf60a9b2a67c4f9fa6d2c1f84be2e968e627b",
+  "repository": "lean4human/L4H-20261216-065807-6C3E-PlanarMaximumAverageBoundedCellDiameter",
+  "reviewer_operation": "site-review-tYgiCbLTxPKHRmC6YwZ_bqpKJlN2_h0ZIrgWkya7zh4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Deza and Xie Propositions 2 and 3 supply attainment and the upper estimate. Integer division of the successor by two rounds half the size upwards for either parity. Four lines yield four thirds, consistent with two triangles and a quadrilateral.",
+  "source_digest": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
+  "target_id": "proposition"
+}
