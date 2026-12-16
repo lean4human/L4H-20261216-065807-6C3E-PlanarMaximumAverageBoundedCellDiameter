@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C3E-PlanarMaximumAverageBoundedCellDiameter",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b",
+      "source": {
+        "revision": "187936e87c1ab658821f4450f29c1f915f49b60a",
+        "path": "README.md",
+        "sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, planar formula",
+        "prior_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$.",
+          "title": "Maximum mean diameter for a simple line arrangement",
+          "value": "This computes the greatest mean for each size, including the dependence on parity."
+        },
+        "zh": {
+          "statement": "当直线数 $n\\ge4$ 时，最大平均直径为 $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$。",
+          "title": "简单直线排列的最大平均直径",
+          "value": "该公式精确给出各规模下的最大平均值，保留直线数的奇偶性影响。"
+        }
+      }
+    }
+  }
 }
