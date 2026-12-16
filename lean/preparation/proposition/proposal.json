@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "n\\geq 4",
+      "id": "size",
+      "lean_fragment": "4 ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Delta_{\\mathcal{A}}({2,n})",
+      "id": "maximum",
+      "lean_fragment": "maximum605 2 n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\lceil\\frac{n}{2}\\rceil",
+      "id": "ceiling",
+      "lean_fragment": "((n+1)/2 : ℕ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(n-1)(n-2)",
+      "id": "denominator",
+      "lean_fragment": "(((n : ℝ)-1)*(n-2))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-187936e87c1ab658821f4450f29c1f915f49b60a",
+  "reading": {
+    "en": {
+      "contribution": "This computes the greatest mean for each size, including the dependence on parity.",
+      "credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+      "motivation": "How close can the mean diameter come to two for a prescribed number of lines?",
+      "statement": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$.",
+      "title": "Maximum mean diameter for a simple line arrangement"
+    },
+    "zh": {
+      "contribution": "该公式精确给出各规模下的最大平均值，保留直线数的奇偶性影响。",
+      "credit": "Antoine Deza 和 Feng Xie 在《Hyperplane Arrangements with Large Average Diameter》命题三中给出该结果。",
+      "motivation": "直线数固定时，平均直径最多能接近二到什么程度？",
+      "statement": "当直线数 $n\\ge4$ 时，最大平均直径为 $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$。",
+      "title": "简单直线排列的最大平均直径"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065807-6C3E-PlanarMaximumAverageBoundedCellDiameter",
+  "review_scope": {
+    "boundary_cases": "For n = 4 the maximum is four thirds.",
+    "correspondence": {
+      "conclusion": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$.",
+      "correspondence": "The quotient (n+1)/2 in natural numbers implements the ceiling. Both other factors in the denominator are positive. The maximum predicate includes a realizing arrangement.",
+      "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+      "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight. Maximize over all such arrangements with the given plane count and dimension.",
+      "reviewer": "site-review-tYgiCbLTxPKHRmC6YwZ_bqpKJlN2_h0ZIrgWkya7zh4",
+      "scope": "For n = 4 the maximum is four thirds.",
+      "source_statement": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$."
+    },
+    "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+    "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+    "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+    "preparer": "site-publication-187936e87c1ab658821f4450f29c1f915f49b60a",
+    "reviewer": "site-review-tYgiCbLTxPKHRmC6YwZ_bqpKJlN2_h0ZIrgWkya7zh4",
+    "source_sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
+    "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antoine Deza",
+      "Feng Xie"
+    ],
+    "locator": "Open Problem Garden, node 605, Discussion, planar formula",
+    "path": "README.md",
+    "prior_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+    "revision": "187936e87c1ab658821f4450f29c1f915f49b60a",
+    "sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879"
+  },
+  "source_digest": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
+  "sources": {
+    "README.md": {
+      "sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.LinearAlgebra.Dimension.Finrank\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.Order.Lattice.Nat\n\nabbrev E605 (d : ℕ) := Fin d → ℝ\nabbrev Forms605 (d n : ℕ) := Fin n → (E605 d →ₗ[ℝ] ℝ)\n\ndef simple605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : Prop :=\n  (∀ i, a i ≠ 0) ∧\n  (∀ T : Finset (Fin n), T.card = d → ∃! x : E605 d, ∀ i ∈ T, a i x = b i) ∧\n  (∀ T : Finset (Fin n), T.card = d+1 → ¬ ∃ x : E605 d, ∀ i ∈ T, a i x = b i)\n\ndef region605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ)\n    (s : Fin n → Bool) : Set (E605 d) :=\n  {x | ∀ i, if s i then a i x ≤ b i else b i ≤ a i x}\n\ndef bounded605 {d : ℕ} (P : Set (E605 d)) : Prop :=\n  ∃ r : ℝ, ∀ x ∈ P, ∀ j, |x j| ≤ r\n\nnoncomputable def cells605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) :\n    Finset (Fin n → Bool) := by\n  classical\n  exact Finset.univ.filter fun s =>\n    (∃ x : E605 d, ∀ i, if s i then a i x < b i else b i < a i x) ∧\n    bounded605 (region605 a b s)\n\ndef vertex605 {d : ℕ} (P : Set (E605 d)) (x : E605 d) : Prop :=\n  x ∈ P ∧ ∀ y ∈ P, ∀ z ∈ P, x + x = y + z → y = z\n\ndef edge605 {d : ℕ} (P : Set (E605 d)) (x y : E605 d) : Prop :=\n  x ≠ y ∧ ∃ L : E605 d →ₗ[ℝ] ℝ, L y = L x ∧\n    (∀ z ∈ P, L z ≤ L x) ∧\n    ∀ z ∈ P, L z = L x → ∃ t : ℝ, 0 ≤ t ∧ t ≤ 1 ∧ z = (1 - t) • x + t • y\n\nnoncomputable def diam605 {d : ℕ} (P : Set (E605 d)) : ℕ :=\n  sInf {k : ℕ | ∀ x y, vertex605 P x → vertex605 P y →\n    ∃ r : ℕ, r ≤ k ∧ ∃ w : ℕ → E605 d, w 0 = x ∧ w r = y ∧\n      (∀ j ≤ r, vertex605 P (w j)) ∧ ∀ j < r, edge605 P (w j) (w (j+1))}\n\nnoncomputable def avg605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : ℝ :=\n  (∑ s ∈ cells605 a b, (diam605 (region605 a b s) : ℝ)) / (cells605 a b).card\n\ndef maximum605 (d n : ℕ) (u : ℝ) : Prop :=\n  (∀ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b → avg605 a b ≤ u) ∧\n  ∃ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b ∧ avg605 a b = u\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 4 ≤ n → maximum605 2 n\n    (2 - 2 * (((n+1)/2 : ℕ) : ℝ) / (((n : ℝ)-1)*(n-2)))",
+    "state": "preparing",
+    "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b"
+  },
+  "target_id": "proposition"
+}
