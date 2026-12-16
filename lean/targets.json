@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b",
-      "source": {
-        "revision": "187936e87c1ab658821f4450f29c1f915f49b60a",
-        "path": "README.md",
-        "sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
-        "authors": [
-          "Antoine Deza",
-          "Feng Xie"
-        ],
-        "locator": "Open Problem Garden, node 605, Discussion, planar formula",
-        "prior_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$.",
@@ -36,7 +23,44 @@
           "title": "简单直线排列的最大平均直径",
           "value": "该公式精确给出各规模下的最大平均值，保留直线数的奇偶性影响。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For n = 4 the maximum is four thirds.",
+        "correspondence": {
+          "conclusion": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$.",
+          "correspondence": "The quotient (n+1)/2 in natural numbers implements the ceiling. Both other factors in the denominator are positive. The maximum predicate includes a realizing arrangement.",
+          "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+          "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight. Maximize over all such arrangements with the given plane count and dimension.",
+          "reviewer": "site-review-tYgiCbLTxPKHRmC6YwZ_bqpKJlN2_h0ZIrgWkya7zh4",
+          "scope": "For n = 4 the maximum is four thirds.",
+          "source_statement": "For $n\\ge4$ lines the maximum mean diameter is $\\Delta(2,n)=2-2\\lceil n/2\\rceil/((n-1)(n-2))$."
+        },
+        "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+        "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+        "evidence": {
+          "audit_sha256": "41932a5870629ca22deedcb04f5844261bc89afc29f364f8fb658a1445f867ab",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b1c1ca966285175222136b39b9caf60a9b2a67c4f9fa6d2c1f84be2e968e627b"
+        },
+        "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+        "preparer": "site-publication-187936e87c1ab658821f4450f29c1f915f49b60a",
+        "reviewer": "site-review-tYgiCbLTxPKHRmC6YwZ_bqpKJlN2_h0ZIrgWkya7zh4",
+        "source_sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879",
+        "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b"
+      },
+      "source": {
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, planar formula",
+        "path": "README.md",
+        "prior_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 3.",
+        "revision": "187936e87c1ab658821f4450f29c1f915f49b60a",
+        "sha256": "40417ef12454cf43103cb3ef9c0a68fe25f036832a991a6bef8d4ec31762a879"
+      },
+      "state": "ready",
+      "target_digest": "8ec589909d1237e71310bdafe95b362e94bcf35d769d1bf6708206782db39a9b"
     }
   }
 }
